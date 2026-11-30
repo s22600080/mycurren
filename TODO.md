@@ -15,7 +15,7 @@
 | E | 커리큘럼 입력: 직접/재생목록/자료+설계, 미리보기→승인→배치 | Implemented / Partially Tested | 직접 생성·단위·일정 추가 확인; 재생목록 HTTPS 필터·미리보기 구현; 자료 업로드/AI 설계 경로는 파일 업로드 시나리오 미실행 |
 | F | 재배치·조정·설정·분석·목표, 되돌리기, 만료 | Implemented / Partially Tested | 제안이 직접 지정 시각 슬롯을 건드리지 않음 확인; 항목별 승인·거절·만료·되돌리기 구현 |
 | G | 모바일 UI, 웹/모바일/함께 보기, 전역 검색, 플래너, 로드맵 | Implemented / Partially Tested | 모바일 전환 후 가로 스크롤 없음 확인; 검색 확장·모바일 6탭 구현 |
-| H | 12장 검증 시나리오 | In Progress | 아래 검증 표 참조 — 전 항목 실행 전 |
+| H | 12장 검증 시나리오 | Tested | `verify_h.js` 19개 항목 전부 통과 — `VERIFICATION.md` 참조 |
 
 ## 운영 지침 반영 확인
 
@@ -42,7 +42,8 @@
 | 정리 대기 2일 만료 | 통과 — `arch`에 `MISSED` 보관 |
 | XSS 이스케이프 | 통과 — `<img onerror>` 실행 안 됨, 텍스트로 표시 |
 | 모바일 가로 스크롤 | 통과 — 없음 |
-| AI API 경로 / PDF 업로드 / draggable 실제 드래그 / 타이머 실사용 | 미실행 — 런타임·API 키·수동 조작 필요 |
+| AI API 경로 / PDF 업로드 / 실제 포인터 드래그 / 장시간 타이머 / 브라우저 동기화 | 미실행 — 런타임·API 키·수동 조작 필요 (`VERIFICATION.md`에 명시) |
+| Phase H 12장 시나리오 19개 항목 | 통과 — `verify_h.js` 실행, 결과는 `VERIFICATION.md` |
 
 ## 알려진 제약
 - AI 런타임(`claude`) 없음 → 모든 AI 기능은 규칙 기반 폴백만 검증.
