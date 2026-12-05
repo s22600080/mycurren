@@ -1,0 +1,65 @@
+# MyCurren
+
+노트북 없이 브라우저 하나로 쓰는 **개인 학습 운영 단일 HTML 앱** — 오늘 할 일, 일정, 분석, 목표, 지식 지도, 커리큘럼, 자료, 리듬 조정까지 한 파일에.
+
+## 소개
+
+`MyCurren.html` 하나로 동작하는 오프라인 우선(offline-first) 웹앱입니다. 서버·빌드·의존성 없이 파일을 열면 바로 실행되고, 데이터는 `localStorage`에 저장됩니다. 학습 루틴 운영에 필요한 기능을 Phase A~H로 나눠 점진적으로 만들었습니다.
+
+- 결과물: `MyCurren.html` (단일 파일, 약 120 KB)
+- 원본 작업공간: `C:\ai-projects\mycurren`
+- 라이브 사이트: https://mycurren.vercel.app
+
+## 주요 기능
+
+| 영역 | 내용 |
+|---|---|
+| 📅 오늘 / 🕒 일정 | 고정 일정·타임블록, 시작 시각 정확 입력 + `manualTime` 자동 시간 보정 |
+| 📊 분석 | 규칙 기반 링크·자료 통계, 축적 상태(`st`/`stDay`) 정확 가산 |
+| 🎯 목표 | 목표 추적·마감 연동 |
+| 🧠 지식 지도 | 노드/링크 구조 시각화 |
+| 📚 커리큘럼 | `curriculum-routine` 데이터 구조 재사용 |
+| 📎 자료 | 자료 저장·링크 |
+| 🧭 조정 | 리듬 제안 + 저장 제안, 커리큘럼 자동 조율, 임계치 알림 |
+| 🤖 AI | `claude` CLI가 있으면 활용, 없으면 규칙 기반 폴백 (실제 실행 환경 미검증) |
+
+## 기술 스타일
+
+- Vanilla JavaScript + HTML + CSS (단일 파일)
+- `localStorage` 영속화, 외부 라이브러리 없음
+- `node --check` 구문 검증 + `verify_h.js` (19개 항목 자동 검증)
+
+## 설치
+
+설치 불필요.
+
+```bash
+git clone https://github.com/s22600080/mycurren.git
+```
+
+## 실행
+
+```bash
+# 방법 1) MyCurren.html 더블클릭
+# 방법 2) 정적 서버
+npx serve .
+# 방법 3) 자동 검증
+node verify_h.js
+```
+
+## 문서
+
+- `TODO.md` — Phase A~H 구현·검증 현황
+- `CHANGELOG.md` — 작업 이력
+- `VERIFICATION.md` — Phase H 검증 결과 (일부 항목은 미검증으로 명시)
+- `AGENTS.md` — 프로젝트 운영 규칙
+
+## 상태 (정직한 표현)
+
+- Phase A~B: `Implemented / Tested`
+- Phase C~G: `Implemented / Partially Tested` (부분 검증)
+- AI API 연동, PDF 저장, 실시간 동기화는 **미검증**
+
+## 라이선스
+
+MIT
