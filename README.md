@@ -8,7 +8,7 @@
 
 - 결과물: `MyCurren.html` (단일 파일, 약 120 KB)
 - 원본 작업공간: `C:\ai-projects\mycurren`
-- 라이브 사이트: https://mycurren.vercel.app
+- 라이브 사이트: 배포 종료 (Vercel 프로젝트 삭제, 2026-12-05). `MyCurren.html`을 직접 열어 사용합니다.
 
 ## 주요 기능
 
