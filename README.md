@@ -1,5 +1,7 @@
 # MyCurren
 
+> **보관용 안내**: 이 저장소는 단일 HTML 구현입니다. 계정 기반의 최신 구현은 [curriculum-routine-v3](https://github.com/s22600080/curriculum-routine-v3)를 보세요.
+
 노트북 없이 브라우저 하나로 쓰는 **개인 학습 운영 단일 HTML 앱** — 오늘 할 일, 일정, 분석, 목표, 지식 지도, 커리큘럼, 자료, 리듬 조정까지 한 파일에.
 
 ## 소개
