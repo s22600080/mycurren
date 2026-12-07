@@ -4,10 +4,9 @@
 
 ## 소개
 
-`MyCurren.html` 하나로 동작하는 오프라인 우선(offline-first) 웹앱입니다. 서버·빌드·의존성 없이 파일을 열면 바로 실행되고, 데이터는 `localStorage`에 저장됩니다. 학습 루틴 운영에 필요한 기능을 Phase A~H로 나눠 점진적으로 만들었습니다.
+`MyCurren.html` 하나로 동작하는 오프라인 우선(offline-first) 웹앱입니다. 서버·빌드 없이 파일을 열면 바로 실행되고 (PDF 가져오기에만 pdf.js를 CDN에서 불러옵니다), 데이터는 `localStorage`에 저장됩니다. 학습 루틴 운영에 필요한 기능을 Phase A~H로 나눠 점진적으로 만들었습니다.
 
-- 결과물: `MyCurren.html` (단일 파일, 약 120 KB)
-- 원본 작업공간: `C:\ai-projects\mycurren`
+- 결과물: `MyCurren.html` (단일 파일, 약 130 KB)
 - 라이브 사이트: 배포 종료 (Vercel 프로젝트 삭제, 2026-12-05). `MyCurren.html`을 직접 열어 사용합니다.
 
 ## 주요 기능
@@ -63,3 +62,14 @@ node verify_h.js
 ## 라이선스
 
 MIT
+
+## 관련 저장소 (같은 앱의 다른 구현)
+
+"커리큘럼 루틴"은 아래처럼 여러 방식으로 만들어져 있습니다. 어느 쪽을 이어서 개발할지 정하면 이 표의 상태 칸에 적어 두세요.
+
+| 저장소 | 구현 | 데이터 저장 | 상태 |
+|---|---|---|---|
+| [curriculum-routine-v3](https://github.com/s22600080/curriculum-routine-v3) | React(단일 HTML) + FastAPI + PostgreSQL, PWA | 서버(계정별, 여러 기기 동기화) | 배포 중 |
+| [curriculum-app](https://github.com/s22600080/curriculum-app) | Expo / React Native + Supabase | Supabase(익명 로그인) | 초기 단계 |
+| [unified-planner](https://github.com/s22600080/unified-planner) | 순수 JS 단일 HTML | 브라우저 `localStorage` | 배포 중 |
+| [mycurren](https://github.com/s22600080/mycurren) | 순수 JS 단일 HTML | 브라우저 `localStorage` | 배포 종료 |
